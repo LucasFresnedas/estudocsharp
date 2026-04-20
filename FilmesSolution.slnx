@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="APIFilmes/APIFilmes.csproj" />
+  <Project Path="FilmeConsumer/FilmeConsumer.csproj" />
+</Solution>
