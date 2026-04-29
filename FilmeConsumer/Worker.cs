@@ -1,4 +1,4 @@
-using FilmeConsumer.Consumers;
+using FilmeConsumer.FilmeOBJ.Consumers;
 
 namespace FilmeConsumer;
 

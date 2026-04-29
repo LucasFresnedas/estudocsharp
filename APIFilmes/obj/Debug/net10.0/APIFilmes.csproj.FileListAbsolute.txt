@@ -38,3 +38,6 @@ C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\APIFilmes\obj\Debug\net10.
 C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\APIFilmes\obj\Debug\net10.0\APIFilmes.genruntimeconfig.cache
 C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\APIFilmes\obj\Debug\net10.0\ref\APIFilmes.dll
 C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\APIFilmes\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\APIFilmes\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\APIFilmes\bin\Debug\net10.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\APIFilmes\obj\Debug\net10.0\APIFilmes.sourcelink.json

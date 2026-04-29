@@ -54,3 +54,9 @@ C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\obj\Debug\ne
 C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\obj\Debug\net10.0\FilmeConsumer.pdb
 C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\obj\Debug\net10.0\FilmeConsumer.genruntimeconfig.cache
 C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\obj\Debug\net10.0\ref\FilmeConsumer.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\lucas\OneDrive\Documentos\Lucas\estudocsharp\FilmeConsumer\obj\Debug\net10.0\FilmeConsumer.sourcelink.json
